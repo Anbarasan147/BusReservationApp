@@ -3,6 +3,7 @@ node_modules/
 dist/
 .env
 .env.local
+.netlify/
 
 # Java / Maven
 backend/target/
@@ -12,3 +13,4 @@ backend/target/
 # macOS / Logs
 .DS_Store
 *.log
+
