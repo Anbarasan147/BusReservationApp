@@ -1,0 +1,14 @@
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+
+# Java / Maven
+backend/target/
+*.jar
+*.class
+
+# macOS / Logs
+.DS_Store
+*.log
